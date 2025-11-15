@@ -1,0 +1,258 @@
+/* RESET BÁSICO Y FUENTE */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Fondo muy claro */
+    color: #333; /* Texto oscuro */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* CLASES DE UTILIDAD PARA OCULTAR/MOSTRAR */
+.hidden {
+    display: none !important;
+}
+
+/* ESTILOS PANTALLA DE LOGIN */
+.full-screen-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f7f6;
+}
+
+.login-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-size: 1.4em;
+    color: #555;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.login-box button {
+    width: 100%;
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    font-size: 1.1em;
+}
+
+.login-box button:hover {
+    background-color: #cc7a00;
+}
+
+.small-text {
+    font-size: 0.8em;
+    color: #999;
+    margin-top: 20px;
+}
+
+/* 1. CABECERA (NAVBAR) */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 2px solid #e0e0e0;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; /* Se queda arriba al hacer scroll */
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ff9900; /* Color naranja/ámbar para el logo */
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #ff9900;
+}
+
+.search-bar input {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    width: 200px;
+}
+
+/* 2. CONTENEDOR PRINCIPAL */
+.main-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* 3. BARRA LATERAL (ASIDE) */
+.sidebar {
+    width: 250px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-right: 20px;
+    height: fit-content; /* Ajusta la altura al contenido */
+}
+
+.sidebar h3 {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+    color: #555;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 8px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #fff0d9; /* Tono naranja claro al pasar el ratón */
+    color: #ff9900;
+}
+
+.sidebar ul li a i {
+    margin-right: 8px;
+}
+
+/* 4. ÁREA DE CONTENIDO CENTRAL (MAIN) */
+.content-area {
+    flex-grow: 1; /* Ocupa el espacio restante */
+}
+
+/* Caja para Publicar */
+.post-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.post-box textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+    box-sizing: border-box; /* Incluye padding en el ancho */
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.post-box button {
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.post-box button:hover {
+    background-color: #cc7a00;
+}
+
+/* Publicación Individual de Idea */
+.idea-post {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 15px;
+    border-left: 5px solid #ff9900; /* Toque de color para destacar la idea */
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+.username {
+    font-weight: bold;
+    color: #333;
+}
+
+.post-content {
+    font-size: 1.2em;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    white-space: pre-wrap; /* Mantiene saltos de línea y espacios */
+}
+
+.post-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.reaction-button {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 5px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #555;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.reaction-button:hover {
+    background-color: #fff0d9;
+    border-color: #ff9900;
+    color: #ff9900;
+}
+
+.reaction-button i {
+    margin-right: 5px;
+}

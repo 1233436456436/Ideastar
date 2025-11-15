@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideastar - Tu Plataforma de Ideas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <div id="login-screen" class="full-screen-center">
+        <div class="login-box">
+            <div class="logo">💡 Ideastar</div>
+            <h2>Bienvenido a la red de las grandes ideas.</h2>
+            <form id="login-form">
+                <input type="text" placeholder="Nombre de Usuario" required>
+                <input type="email" placeholder="Correo Electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit" onclick="simularLogin(event)">Entrar a Ideastar</button>
+            </form>
+            <p class="small-text">Esta es una simulación. Los datos no se guardan.</p>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <header class="navbar">
+            <div class="logo">💡 Ideastar</div>
+            <nav>
+                <a href="#">Inicio</a>
+                <a href="#">Tendencias</a>
+                <a href="#">Perfil</a>
+            </nav>
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar ideas...">
+            </div>
+        </header>
+
+        <div class="main-container">
+
+            <aside class="sidebar">
+                <h3>Categorías Populares</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-rocket"></i> Startups</a></li>
+                    <li><a href="#"><i class="fas fa-palette"></i> Diseño</a></li>
+                    <li><a href="#"><i class="fas fa-brain"></i> Filosofía</a></li>
+                    <li><a href="#"><i class="fas fa-code"></i> Tecnología</a></li>
+                    <li><a href="#"><i class="fas fa-leaf"></i> Sostenibilidad</a></li>
+                </ul>
+            </aside>
+
+            <main class="content-area">
+
+                <div class="post-box">
+                    <textarea placeholder="¡Escribe tu gran idea aquí! Solo el concepto, sé conciso. (400 caracteres máx.)"></textarea>
+                    <button>Publicar Idea</button>
+                </div>
+
+                <div class="idea-post">
+                    <div class="post-header">
+                        <span class="username">@Usuario_Innovador</span>
+                        <span class="timestamp">Hace 5 min</span>
+                    </div>
+                    <div class="post-content">
+                        "Una aplicación que usa IA para resumir artículos científicos complejos en tres puntos clave para no expertos."
+                    </div>
+                    <div class="post-actions">
+                        <button class="reaction-button" onclick="increaseReaction(this, 'foco', 'idea-1')"><i class="fas fa-lightbulb"></i> <span id="idea-1-foco">150</span></button>
+                        <button class="reaction-button" onclick="increaseReaction(this, 'cohete', 'idea-1')"><i class="fas fa-rocket"></i> <span id="idea-1-cohete">45</span></button>
+                        <button class="reaction-button" onclick="increaseReaction(this, 'pregunta', 'idea-1')"><i class="fas fa-question-circle"></i> <span id="idea-1-pregunta">20</span></button>
+                    </div>
+                </div>
+
+                <div class="idea-post">
+                    <div class="post-header">
+                        <span class="username">@Mente_Creativa</span>
+                        <span class="timestamp">Hace 2 horas</span>
+                    </div>
+                    <div class="post-content">
+                        "Diseñar envases de alimentos completamente comestibles hechos de almidón y saborizantes naturales para eliminar residuos plásticos."
+                    </div>
+                    <div class="post-actions">
+                         <button class="reaction-button" onclick="increaseReaction(this, 'foco', 'idea-2')"><i class="fas fa-lightbulb"></i> <span id="idea-2-foco">88</span></button>
+                        <button class="reaction-button" onclick="increaseReaction(this, 'cohete', 'idea-2')"><i class="fas fa-rocket"></i> <span id="idea-2-cohete">60</span></button>
+                        <button class="reaction-button" onclick="increaseReaction(this, 'pregunta', 'idea-2')"><i class="fas fa-question-circle"></i> <span id="idea-2-pregunta">10</span></button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
